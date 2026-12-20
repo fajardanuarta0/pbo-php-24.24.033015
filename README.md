@@ -23,5 +23,5 @@ Program ini merupakan tugas praktikum Pemrograman Berorientasi Objek (PBO) yang 
 - Git
 
 ### Author
-Nama: William Hans Permana
-NIM: 24.24.030313
+Nama: Fajar Danuarta
+NIM: 24.24.033015
